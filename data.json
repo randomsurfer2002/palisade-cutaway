@@ -1,10 +1,53 @@
 {
   "palisade": {
-    "name": "Palisade Cutaway",
-    "age": "EDIT: e.g. approx. 4,000 years old",
-    "found": "EDIT: place where it was found",
-    "kept": "EDIT: museum / room where it is kept",
-    "model": "palisade.glb",
+    "name": "Mauryan Wooden Palisade",
+    "category": "Waterlogged Finds",
+    "subtitle": "A fragment of an ancient city",
+    "age": "Mauryan period (approximately 2,300 years ago)",
+    "found": "Ancient Pataliputra, present-day Patna, Bihar",
+    "kept": "Patna Museum, Bihar",
+    "facts": [
+      [
+        "Material",
+        "Wood"
+      ],
+      [
+        "Object type",
+        "Architectural timber"
+      ],
+      [
+        "Original function",
+        "Part of a defensive timber structure"
+      ]
+    ],
+    "about": "The wooden palisade of ancient Pataliputra formed part of the city's defensive architecture. Constructed using upright timbers connected by horizontal wooden elements, the structure provides evidence of ancient urban planning, engineering knowledge and the extensive use of timber in early Indian architecture.",
+    "features": [
+      [
+        "Upright timbers",
+        "Formed the vertical arrangement of the structure"
+      ],
+      [
+        "Horizontal sleeper",
+        "Connected rows of upright timber elements"
+      ],
+      [
+        "Timber arrangement",
+        "Reveals aspects of the original construction system"
+      ],
+      [
+        "Wood grain",
+        "Allows observation of the organic material"
+      ],
+      [
+        "Architectural assembly",
+        "Helps interpret the individual timber's wider function"
+      ]
+    ],
+    "significance": "The surviving timber provides a tangible connection to the architecture of ancient Pataliputra and helps researchers understand construction traditions that rarely survive in organic materials.",
+    "didyouknow": "Wet, oxygen-poor archaeological deposits can slow the deterioration of buried wood, allowing organic material to survive for centuries.",
+    "modelLabel": "Digital timber representation and interpretative architectural reconstruction.",
+    "journey": "Discover why preserving archaeological wood can be particularly challenging.",
+    "model": "models/palisade.glb",
     "scale": "1 1 1",
     "marker": "marker.patt"
   }
