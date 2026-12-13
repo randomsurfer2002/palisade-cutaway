@@ -4,7 +4,7 @@
     "age": "EDIT: e.g. approx. 4,000 years old",
     "found": "EDIT: place where it was found",
     "kept": "EDIT: museum / room where it is kept",
-    "model": "models/palisade.glb",
+    "model": "palisade.glb",
     "scale": "1 1 1",
     "marker": "marker.patt"
   }
