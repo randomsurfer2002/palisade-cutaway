@@ -47,7 +47,7 @@
     "didyouknow": "Wet, oxygen-poor archaeological deposits can slow the deterioration of buried wood, allowing organic material to survive for centuries.",
     "modelLabel": "Digital timber representation and interpretative architectural reconstruction.",
     "journey": "Discover why preserving archaeological wood can be particularly challenging.",
-    "model": "models/palisade.glb",
+    "model": "palisade.glb",
     "scale": "1 1 1",
     "marker": "marker.patt"
   }
